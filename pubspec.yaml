@@ -1,0 +1,54 @@
+name: sumobot_app
+description: "A mobile app for controlling our sumobot using BLE connection"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_blue_plus: ^2.2.1
+  permission_handler: ^12.0.1
+  flutter_joystick: ^0.2.2
+  provider: ^6.1.5+1
+  lottie: ^3.3.3
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.7
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/sumobot-logo.png"
+  min_sdk_android: 21
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/images/sumobot-logo-transparent.png
+  android_12:
+    image: assets/images/sumobot-logo-transparent.png
+    color: "#000000"
+  fullscreen: true
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/animations/
+    - assets/images/
+
+
+  fonts:
+    - family: PressStart2P
+      fonts:
+        - asset: assets/fonts/PressStart2P-Regular.ttf
