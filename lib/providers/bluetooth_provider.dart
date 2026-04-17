@@ -66,7 +66,7 @@ class BluetoothProvider extends ChangeNotifier {
     try {
       List<int> bytes = command.codeUnits;
 
-      await rxCharacteristic!.write(bytes, withoutResponse: false);
+      await rxCharacteristic?.write(bytes, withoutResponse: false);
       debugPrint("Sent to ESP32: $command");
     } catch (e) {
       debugPrint("Failed to send command: $e");
@@ -75,7 +75,7 @@ class BluetoothProvider extends ChangeNotifier {
 
   void disconnect() async {
     if (connectedDevice != null) {
-      await connectedDevice!.disconnect();
+      await connectedDevice?.disconnect();
       connectedDevice = null;
       rxCharacteristic = null;
       notifyListeners();

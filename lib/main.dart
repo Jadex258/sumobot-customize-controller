@@ -4,12 +4,14 @@ import 'package:provider/provider.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'package:sumobot_app/pages/device_discovery_page.dart';
 import 'package:sumobot_app/providers/bluetooth_provider.dart';
+import 'package:sumobot_app/providers/settings_provider.dart';
 
 void main() {
   runApp(
     MultiProvider(
       providers: [
         ChangeNotifierProvider(create: (_) => BluetoothProvider()),
+        ChangeNotifierProvider(create: (_) => SettingsProvider()),
       ],
       child: const SumoBotApp(),
     ),
